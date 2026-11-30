@@ -18,7 +18,7 @@ window.BADMINTON_LOG = {
       title_en: "Sawasdee Cup 2026 · Pattaya",
       start: "2026-11-27",
       end: "2026-11-28",
-      travel_start: "2026-10-25",
+      travel_start: "2026-11-25",
       travel_end: "2026-11-30",
       country: "Thailand",
       city: "Pattaya",
