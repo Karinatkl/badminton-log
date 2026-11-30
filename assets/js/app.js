@@ -8,7 +8,7 @@
   const TYPE_LABEL = { individual: "個人", team: "團體" };
   const OWNER_LABEL = { me: "我", pofai: "Hung Po Fai", yiufai: "Li Yiu Fai" };
 
-  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const TBD_VALUES = ["", "待補", "待確認", "TBD", "待定"];
   const isTBD = (v) => TBD_VALUES.includes(String(v == null ? "" : v).trim());
   const shortDate = (d) => (d ? d.slice(5, 10).replace("-", "/") : "");
