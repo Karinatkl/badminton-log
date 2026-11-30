@@ -147,6 +147,7 @@ def page(c):
       <a href="../index.html">賽事總表</a>
       <a href="../calendar.html">年曆</a>
       <a href="../matches.html">全部場次</a>
+      <a href="../pending.html">待填</a>
       <a href="https://github.com/Karinatkl/badminton-log" rel="noopener">GitHub</a>
     </nav>
   </header>

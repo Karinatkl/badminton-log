@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>賽果待填清單｜Badminton Log</title>
+  <meta name="description" content="邊場未填賽果、邊場未有賽程、邊場未寫檢討 — 一眼睇清。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/calendar.css?v=20261204a">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="dot"></span> Badminton Log</a>
+    <nav>
+      <a href="index.html">賽事總表</a>
+      <a href="calendar.html">年曆</a>
+      <a href="matches.html">全部場次</a>
+      <a class="on" href="pending.html">待填</a>
+      <a href="https://github.com/Karinatkl/badminton-log" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="cal-hero">
+      <div class="eyebrow">BADMINTON LOG · 待填清單</div>
+      <h1>仲有咩未填？</h1>
+      <p class="lead">逐場列出未填賽果嘅場次、未有賽程嘅賽事、同未寫檢討嘅賽事。補完之後呢頁會自動清空。</p>
+      <div class="cal-kpis" id="pKpis"></div>
+    </section>
+
+    <div class="section-head">
+      <h2>待填賽果（逐場）</h2>
+      <p>只計你自己出賽嘅場次</p>
+    </div>
+    <div class="table-scroll">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>日期</th>
+            <th>賽事</th>
+            <th>項目</th>
+            <th>輪次</th>
+            <th>編號</th>
+            <th>對手</th>
+            <th>狀態</th>
+          </tr>
+        </thead>
+        <tbody id="openBody"></tbody>
+      </table>
+    </div>
+
+    <div class="section-head">
+      <h2>未排賽程</h2>
+      <p>未有時間表／場次紀錄</p>
+    </div>
+    <ul class="pending-list" id="noSchedule"></ul>
+
+    <div class="section-head">
+      <h2>未寫檢討</h2>
+      <p>賽後檢討空白</p>
+    </div>
+    <ul class="pending-list" id="noEval"></ul>
+
+    <p class="empty">補資料方法：改 <code>data/competitions.js</code>（場次 <code>result</code> 填 <code>"W"</code> / <code>"L"</code>），再跑 <code>python3 scripts/gen_comps.py</code>。</p>
+  </main>
+
+  <footer class="site-foot">
+    <span>© Karina To · Badminton Log</span>
+    <span>資料：<code>data/competitions.js</code></span>
+  </footer>
+
+  <script src="data/competitions.js?v=20261203c"></script>
+  <script src="assets/js/pending.js?v=20261204a"></script>
+</body>
+</html>
