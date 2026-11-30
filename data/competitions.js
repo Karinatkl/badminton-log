@@ -117,7 +117,7 @@ window.BADMINTON_LOG = {
       venue: "李福林體育館（待確認）",
       type: "team",
       type_note: "團體賽",
-      events: ["單打"],
+      events: ["女單"],
       partner: "隊友 Sally（團體單打）",
       status: "COMPLETED",
       fee: "待補",
@@ -161,7 +161,7 @@ window.BADMINTON_LOG = {
       venue: "待補",
       type: "individual",
       type_note: "個人報名",
-      events: ["單打", "女雙"],
+      events: ["女單", "女雙"],
       partner: "Pinky（女雙）",
       status: "COMPLETED",
       fee: "₩60,000",
@@ -170,8 +170,8 @@ window.BADMINTON_LOG = {
       links: [{ label: "旅行日誌：韓國行程", url: "https://karinatkl.github.io/travel-log/trips/2026-09-korea/" }],
       note: "住安養同一間酒店五晚，比賽集中 9/5–9/6。",
       schedule: [
-        { date: "2026-09-05", time: "11:30", no: "第十場", event: "單打", round: "分組賽", court: "待補", owner: "me", partner: "—", opponent: "待補", result: "TBD", score: "", note: "" },
-        { date: "2026-09-05", time: "12:30", no: "第十四場", event: "單打", round: "分組賽", court: "待補", owner: "me", partner: "—", opponent: "待補", result: "TBD", score: "", note: "" },
+        { date: "2026-09-05", time: "11:30", no: "第十場", event: "女單", round: "分組賽", court: "待補", owner: "me", partner: "—", opponent: "待補", result: "TBD", score: "", note: "" },
+        { date: "2026-09-05", time: "12:30", no: "第十四場", event: "女單", round: "分組賽", court: "待補", owner: "me", partner: "—", opponent: "待補", result: "TBD", score: "", note: "" },
         { date: "2026-09-06", time: "09:45", no: "待補", event: "女雙", round: "待補", court: "待補", owner: "me", partner: "Pinky", opponent: "待補", result: "TBD", score: "", note: "" },
         { date: "2026-09-06", time: "11:15", no: "待補", event: "女雙", round: "待補", court: "待補", owner: "me", partner: "Pinky", opponent: "待補", result: "TBD", score: "", note: "" }
       ],

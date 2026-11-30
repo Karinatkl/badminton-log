@@ -23,7 +23,7 @@ Karina 嘅比賽紀錄站：賽事總表、逐場賽程、賽果、賽後檢討�
   country / city / venue,        // venue = 場館或地址
   type: "individual" | "team",   // 個人 / 團體
   type_note,                     // 例如「以東南亞隊名義出賽」
-  events: ["女單", "混雙"],
+  events: ["女單", "混雙"],   // 單打＝女單，唔再分開
   partner,                       // 拍檔 / 隊友
   status, fee, video,            // video = YouTube 或任何連結
   note, links, schedule,
