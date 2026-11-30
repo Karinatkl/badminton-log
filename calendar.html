@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 賽事年曆｜Badminton Log</title>
+  <meta name="description" content="2026 年羽毛球賽事年曆 — 一年 12 個月，一眼睇清幾時比賽。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/calendar.css">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="dot"></span> Badminton Log</a>
+    <nav>
+      <a href="index.html">賽事總表</a>
+      <a href="calendar.html">年曆</a>
+      <a href="matches.html">全部場次</a>
+      <a href="https://github.com/Karinatkl/badminton-log" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="cal-hero">
+      <div class="eyebrow">BADMINTON LOG · 2026</div>
+      <h1>2026 賽事年曆</h1>
+      <p class="lead">一年 12 個月一頁睇清：邊個月有比賽、打幾多場、個人定團體。撳格仔就跳去該場賽事嘅詳情。</p>
+      <div class="cal-kpis" id="calKpis"></div>
+    </section>
+
+    <div class="cal-legend">
+      <span><i class="ind"></i>個人</span>
+      <span><i class="team"></i>團體</span>
+      <span><i style="background:#fff;border:1.5px solid var(--accent)"></i>今日</span>
+    </div>
+
+    <div class="year-rail" id="yearRail"></div>
+
+    <div class="month-grid" id="monthGrid"></div>
+  </main>
+
+  <footer class="site-foot">
+    <span>© Karina To · Badminton Log</span>
+    <span>資料：<code>data/competitions.js</code></span>
+  </footer>
+
+  <script src="data/competitions.js?v=20261201c"></script>
+  <script src="assets/js/calendar.js?v=20261201c"></script>
+</body>
+</html>

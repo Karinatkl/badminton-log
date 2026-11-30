@@ -1,0 +1,91 @@
+/* 年度賽事年曆 */
+.cal-hero { margin: 26px 0 26px; }
+.cal-hero .eyebrow { font-size: 11px; letter-spacing: .22em; color: var(--dim); margin-bottom: 8px; }
+.cal-hero h1 { font-size: 34px; margin: 0 0 10px; letter-spacing: -0.02em; }
+.cal-hero .lead { margin: 0 0 18px; font-size: 14.5px; color: var(--ink-2); max-width: 560px; }
+.cal-kpis { display: flex; gap: 26px; flex-wrap: wrap; }
+.cal-kpis div b { display: block; font-size: 22px; line-height: 1.2; }
+.cal-kpis div span { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--dim); }
+
+.cal-legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--ink-2); margin: 0 0 18px; flex-wrap: wrap; }
+.cal-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.cal-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.cal-legend i.ind { background: var(--accent); }
+.cal-legend i.team { background: #b07b2b; }
+
+/* 年度條 */
+.year-rail {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px;
+  margin: 0 0 22px; padding: 14px 16px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.year-rail button {
+  appearance: none; border: 0; background: none; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 6px 2px; border-radius: 8px; color: var(--ink-2); font: inherit;
+}
+.year-rail button:hover { background: #f4f7f1; }
+.year-rail .m { font-size: 11.5px; letter-spacing: .06em; }
+.year-rail .bar { width: 100%; height: 34px; display: flex; flex-direction: column-reverse; gap: 2px; }
+.year-rail .bar i { display: block; border-radius: 2px; background: var(--accent); height: 4px; }
+.year-rail .bar i.team { background: #b07b2b; }
+.year-rail .n { font-size: 11px; color: var(--dim); font-variant-numeric: tabular-nums; }
+
+/* 月卡 */
+.month-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.month {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 14px 12px 12px;
+}
+.month-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 8px; padding: 0 2px; }
+.month-head b { font-size: 15px; letter-spacing: -0.01em; }
+.month-head small { font-size: 11.5px; color: var(--dim); }
+.month-head .cnt { color: var(--accent); font-weight: 600; }
+
+.dows, .days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; }
+.dows span { font-size: 10.5px; color: var(--dim); text-align: center; padding-bottom: 4px; letter-spacing: .04em; }
+.dows span.we { color: #b3aaa0; }
+
+.cell {
+  position: relative; min-height: 34px; border-radius: 5px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 2px 3px 3px; font-size: 10.5px; color: var(--ink-2);
+  background: transparent;
+}
+.cell.empty { visibility: hidden; }
+.cell .d { font-variant-numeric: tabular-nums; line-height: 1.1; }
+.cell.ind { background: rgba(29, 107, 79, .14); color: #14402f; }
+.cell.team { background: rgba(176, 123, 43, .16); color: #6b4a13; }
+.cell.ind.edge-start { border-left: 2px solid var(--accent); }
+.cell.ind.edge-end { border-right: 2px solid var(--accent); }
+.cell.team.edge-start { border-left: 2px solid #b07b2b; }
+.cell.team.edge-end { border-right: 2px solid #b07b2b; }
+.cell a { position: absolute; inset: 0; text-decoration: none; border-radius: 5px; }
+.cell .lbl {
+  font-size: 9.5px; line-height: 1.15; font-weight: 600;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.cell.today { outline: 1.5px solid var(--accent); outline-offset: 1px; }
+.cell .dotmark { width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: .55; }
+
+.no-month {
+  grid-column: 1 / -1; text-align: center; font-size: 12px; color: var(--dim);
+  padding: 14px; border: 1px dashed var(--line); border-radius: 10px; background: #fbfbf7;
+}
+
+/* 圖例 hover 提示 */
+.cell[data-tip] { cursor: pointer; }
+
+@media (max-width: 1080px) {
+  .month-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 767px) {
+  .month-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .year-rail { grid-template-columns: repeat(6, 1fr); }
+  .cal-hero h1 { font-size: 26px; }
+  .cell { min-height: 30px; font-size: 9.5px; }
+  .cell .lbl { display: none; }
+}
+@media (max-width: 420px) {
+  .month-grid { grid-template-columns: 1fr; }
+}
