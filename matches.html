@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>全部場次｜Badminton Log</title>
+  <meta name="description" content="所有比賽場次一頁睇清 — 日期、時間、項目、場地、賽果。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="dot"></span> Badminton Log</a>
+    <nav>
+      <a href="index.html">賽事總表</a>
+      <a class="on" href="matches.html">全部場次</a>
+      <a href="https://github.com/Karinatkl/badminton-log" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="section-head">
+      <h2>全部場次</h2>
+      <p>逐場時間表 · 由新到舊</p>
+    </div>
+
+    <div class="match-list" id="matchList"></div>
+  </main>
+
+  <footer class="site-foot">
+    <span>© Karina To · Badminton Log</span>
+    <span>資料：<code>data/competitions.js</code></span>
+  </footer>
+
+  <script src="data/competitions.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

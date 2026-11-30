@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>羽毛球賽程紀錄｜Badminton Log</title>
+  <meta name="description" content="Karina 嘅羽毛球比賽紀錄 — 賽事、逐場賽程、賽果同賽後檢討。">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="dot"></span> Badminton Log</a>
+    <nav>
+      <a class="on" href="index.html">賽事總表</a>
+      <a href="matches.html">全部場次</a>
+      <a href="https://github.com/Karinatkl/badminton-log" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-in">
+        <div class="eyebrow">BADMINTON LOG · 比賽紀錄</div>
+        <h1>羽毛波，一場一場記低。</h1>
+        <p class="lead">由報名、賽程、場地編號到賽果同賽後檢討。每次落場都留個底，第二年再打就知自己進步幾多。</p>
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>賽事總表</h2>
+      <p>共 <span id="count">—</span> · 資料更新 <span id="updated">—</span></p>
+    </div>
+
+    <div class="filters">
+      <input id="q" type="search" placeholder="搜尋賽事／城市／拍檔…" autocomplete="off">
+      <select id="f-year"><option value="">全部年份</option></select>
+      <select id="f-status"><option value="">全部狀態</option></select>
+      <select id="f-type"><option value="">個人 / 團體</option></select>
+      <select id="f-events"><option value="">全部項目</option></select>
+      <select id="f-country"><option value="">全部地區</option></select>
+    </div>
+
+    <div class="table-scroll">
+      <table class="comp-table">
+        <thead>
+          <tr>
+            <th>日期</th>
+            <th>賽事</th>
+            <th>城市／場地</th>
+            <th>類型</th>
+            <th>項目</th>
+            <th class="num">場次</th>
+            <th>勝 / 負</th>
+            <th>詳情</th>
+          </tr>
+        </thead>
+        <tbody id="compBody"></tbody>
+      </table>
+    </div>
+    <p class="empty" id="empty" hidden>冇符合條件嘅賽事。</p>
+
+    <div class="section-head">
+      <h2>2027 賽季</h2>
+      <p>未開始報名</p>
+    </div>
+    <p class="empty">
+      2027 賽程仲未定。報咗名、或者有比賽日期，話我知就加落去 —— 未確認嘅都可以先行 <code>PLANNING</code>。
+    </p>
+  </main>
+
+  <footer class="site-foot">
+    <span>© Karina To · Badminton Log</span>
+    <span>資料：<code>data/competitions.js</code></span>
+  </footer>
+
+  <script src="data/competitions.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
