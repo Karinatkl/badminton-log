@@ -63,8 +63,8 @@
 .cell.team.edge-end { border-right: 2px solid #b07b2b; }
 .cell a { position: absolute; inset: 0; text-decoration: none; border-radius: 5px; }
 .cell .lbl {
-  font-size: 9.5px; line-height: 1.15; font-weight: 600;
-  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-size: 9px; line-height: 1.1; font-weight: 600;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%;
 }
 .cell.today { outline: 1.5px solid var(--accent); outline-offset: 1px; }
 .cell .dotmark { width: 5px; height: 5px; border-radius: 50%; background: currentColor; opacity: .55; }

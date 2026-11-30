@@ -13,7 +13,7 @@ window.BADMINTON_LOG = {
   competitions: [
     {
       id: "2026-11-28-thailand-sawasdee",
-      short: "Sawasdee",
+      short: "SWS",
       title: "2026.1125-1130 泰國芭堤雅 Sawasdee Cup",
       title_en: "Sawasdee Cup 2026 · Pattaya",
       start: "2026-11-27",
@@ -67,7 +67,7 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-10-25-sea-team",
-      short: "SEA 團體",
+      short: "SEA",
       title: "2026.1025 東南亞團體賽",
       title_en: "South East Asia Team Event 2026",
       start: "2026-10-25",
@@ -113,7 +113,7 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-10-19-kingfat-cup",
-      short: "敬發盃",
+      short: "敬發",
       title: "2026.1019 敬發盃（大埔李福林）",
       title_en: "King Fat Cup 2026 · Tai Po",
       start: "2026-10-19",
@@ -136,7 +136,7 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-09-19-warden-cup",
-      short: "會長盃",
+      short: "會長",
       title: "2026.0919 會長盃（深水埗體育館）",
       title_en: "Chairman's Cup 2026 · Sham Shui Po",
       start: "2026-09-19",
@@ -189,7 +189,7 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-04-taiwan-ymq",
-      short: "台灣 YMQ",
+      short: "台灣",
       title: "2026.0408-0415 台灣（YMQ・台北）",
       title_en: "Taiwan YMQ 2026 · Taipei",
       start: "2026-04-08",
