@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>2026 賽事年曆｜Badminton Log</title>
+  <title>賽事年曆｜Badminton Log</title>
   <meta name="description" content="2026 年羽毛球賽事年曆 — 一年 12 個月，一眼睇清幾時比賽。">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css?v=20261201d">
-  <link rel="stylesheet" href="assets/css/calendar.css?v=20261203d">
+  <link rel="stylesheet" href="assets/css/calendar.css?v=20261204a">
 </head>
 <body>
   <header class="site-head">
@@ -23,7 +23,7 @@
   <main class="wrap">
     <section class="cal-hero">
       <div class="eyebrow">BADMINTON LOG · 2026</div>
-      <h1>2026 賽事年曆</h1>
+      <h1 id="calTitle">賽事年曆</h1>
       <p class="lead">一年 12 個月一頁睇清：邊個月有比賽、打幾多場、個人定團體。撳格仔就跳去該場賽事嘅詳情。</p>
       <div class="cal-kpis" id="calKpis"></div>
     </section>
@@ -35,6 +35,7 @@
       <span><i style="background:#fff;border:1.5px solid var(--accent)"></i>今日</span>
     </div>
 
+    <div class="year-tabs" id="yearTabs"></div>
     <div class="year-rail" id="yearRail"></div>
 
     <div class="month-grid" id="monthGrid"></div>
@@ -46,6 +47,6 @@
   </footer>
 
   <script src="data/competitions.js?v=20261203c"></script>
-  <script src="assets/js/calendar.js?v=20261202b"></script>
+  <script src="assets/js/calendar.js?v=20261204c"></script>
 </body>
 </html>
