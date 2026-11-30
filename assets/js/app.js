@@ -58,7 +58,8 @@
     const place = `${isTBD(c.city) ? "待補" : esc(c.city)}${c.venue && !isTBD(c.venue) ? `<span class="en">${esc(c.venue)}</span>` : ""}`;
     return `<tr data-status="${esc(c.status)}" data-type="${esc(c.type || "")}" data-events="${esc((c.events || []).join("|"))}" data-country="${esc(c.country)}" data-year="${yearOf(c.start)}"
       data-search="${esc([c.title, c.title_en, c.city, c.venue, c.country, (c.events || []).join(" "), c.partner, c.note].join(" "))}">
-      <td class="nowrap">${esc(shortDate(c.start))}<span class="dim"> – ${esc(shortDate(c.end))}</span></td>
+      <td class="nowrap">${esc(shortDate(c.start))}<span class="dim"> – ${esc(shortDate(c.end))}</span>${
+        c.travel_start ? `<span class="en">行程 ${esc(shortDate(c.travel_start))}–${esc(shortDate(c.travel_end))}</span>` : ""}</td>
       <td>
         <a class="comp-link" href="${esc(c.detail || "#")}">${esc(c.title)}</a>
         <span class="en">${esc(c.title_en || "")}</span>

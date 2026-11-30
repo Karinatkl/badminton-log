@@ -87,3 +87,17 @@
 @media (max-width: 420px) {
   .month-grid { grid-template-columns: 1fr; }
 }
+
+/* ── 行程色帶（外遊期間，唔一定比賽）────── */
+.cell.travel { background: #f0f3ea; color: #6b7770; }
+.cell.travel .d { color: #77837a; }
+.cell.travel .lbl { color: #6b7770; font-weight: 500; letter-spacing: .04em; }
+.cell.t-start.ind-t { border-left: 2px solid rgba(29, 107, 79, .55); }
+.cell.t-end.ind-t { border-right: 2px solid rgba(29, 107, 79, .55); }
+.cell.t-start.team-t { border-left: 2px solid rgba(176, 123, 43, .6); }
+.cell.t-end.team-t { border-right: 2px solid rgba(176, 123, 43, .6); }
+.cal-legend i.trip { background: #f0f3ea; border: 1px solid var(--line); }
+
+/* 比賽日本身都喺行程之內：底部加行程帶 */
+.cell.in-trip.ind { box-shadow: inset 0 -3px 0 rgba(29, 107, 79, .28); }
+.cell.in-trip.team { box-shadow: inset 0 -3px 0 rgba(176, 123, 43, .32); }

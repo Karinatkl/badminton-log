@@ -18,11 +18,17 @@
     return out;
   }
 
-  const dayMap = {}; // "YYYY-MM-DD" -> [{comp, isStart}]
+  const dayMap = {};   // 比賽日
+  const travelMap = {}; // 行程日（外遊期間，唔一定比賽）
   comps.forEach((c) => {
     expand(c).forEach((x) => {
       (dayMap[x.date] = dayMap[x.date] || []).push({ comp: c, isStart: x.isStart, isEnd: x.isEnd });
     });
+    if (c.travel_start && c.travel_end) {
+      expand({ start: c.travel_start, end: c.travel_end }).forEach((x) => {
+        (travelMap[x.date] = travelMap[x.date] || []).push({ comp: c, isStart: x.isStart, isEnd: x.isEnd });
+      });
+    }
   });
 
   /* KPI */
@@ -74,12 +80,24 @@
     for (let d = 1; d <= lastDay; d++) {
       const k = key(YEAR, m, d);
       const marks = dayMap[k];
-      if (!marks) {
+      const trip = travelMap[k];
+      if (!marks && !trip) {
         cells += `<div class="cell"><span class="d">${d}</span></div>`;
+        continue;
+      }
+      if (!marks && trip) {
+        const tc = trip[0].comp;
+        const tcls = ["cell", "travel", tc.type === "team" ? "team-t" : "ind-t"];
+        if (trip[0].isStart) tcls.push("t-start");
+        if (trip.some((x) => x.isEnd)) tcls.push("t-end");
+        const thref = tc.detail ? `../${tc.detail}` : "";
+        const ttip = `${tc.title}｜行程（非比賽日）`;
+        cells += `<div class="${tcls.join(" ")}" data-tip="${esc(ttip)}"><span class="d">${d}</span>${trip[0].isStart ? '<span class="lbl">行程</span>' : ""}${thref ? `<a href="${esc(thref)}" aria-label="${esc(ttip)}"></a>` : ""}</div>`;
         continue;
       }
       const c = marks[0].comp;
       const cls = ["cell", c.type === "team" ? "team" : "ind"];
+      if (trip) cls.push("in-trip");
       if (marks[0].isStart) cls.push("edge-start");
       if (marks.some((x) => x.isEnd)) cls.push("edge-end");
       if (k === todayKey) cls.push("today");

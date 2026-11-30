@@ -115,7 +115,8 @@ def page(c):
     )
     facts = f"""
     <dl class="fact-grid">
-      <div class="fact"><dt>日期</dt><dd>{esc(c.get('start'))} – {esc(c.get('end'))}</dd></div>
+      <div class="fact"><dt>比賽日期</dt><dd>{esc(c.get('start'))} – {esc(c.get('end'))}</dd></div>
+      <div class="fact"><dt>行程期間</dt><dd>{('<a href="' + esc(c.get('travel_link')) + '" rel="noopener">' + esc(c.get('travel_start')) + ' – ' + esc(c.get('travel_end')) + '</a>') if (c.get('travel_start') and c.get('travel_link')) else ((esc(c.get('travel_start')) + ' – ' + esc(c.get('travel_end'))) if c.get('travel_start') else '<span class="dim">本地賽事</span>')}</dd></div>
       <div class="fact"><dt>城市</dt><dd>{val(c.get('city'))}<small>{val(c.get('country'))}</small></dd></div>
       <div class="fact"><dt>場地</dt><dd>{val(c.get('venue'))}</dd></div>
       <div class="fact"><dt>類型</dt><dd>{esc(TYPE_LABEL.get(c.get('type'), '待補'))}<small>{val(c.get('type_note'))}</small></dd></div>
