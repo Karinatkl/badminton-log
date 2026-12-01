@@ -84,7 +84,7 @@ def schedule_table(c):
         else:
             pair = f'<span class="dim">{esc(owner_label.get(m.get("owner"), m.get("owner")))} 場次</span>'
         res = {"W": '<span class="w">贏</span>', "L": '<span class="l">輸</span>',
-               "BYE": '<span class="t">輪空</span>'}.get(m.get("result"), '<span class="tbd">待填</span>')
+               "BYE": '<span class="t">輪空</span>', "N/A": '<span class="t">未打</span>'}.get(m.get("result"), '<span class="tbd">待填</span>')
         body.append(
             f"<tr><td>{esc(short_date(m.get('date')))}</td><td>{val(m.get('time'))}</td>"
             f"<td>{val(m.get('no'))}</td><td>{esc(m.get('event'))}</td><td>{val(m.get('round'))}</td>"
