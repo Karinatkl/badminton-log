@@ -22,7 +22,7 @@
       total: ms.length,
       w: ms.filter((m) => m.result === "W").length,
       l: ms.filter((m) => m.result === "L").length,
-      pending: ms.filter((m) => !["W", "L", "BYE"].includes(m.result)).length
+      pending: ms.filter((m) => !["W", "L", "BYE", "N/A"].includes(m.result)).length
     };
   }
 
@@ -124,7 +124,7 @@
         .sort((a, b) => (a.date + (a.time || "")).localeCompare(b.date + (b.time || "")))
         .map((m) => {
           const r = m.result;
-          const resultTxt = r === "W" ? '<span class="w">贏</span>' : r === "L" ? '<span class="l">輸</span>' : r === "BYE" ? '<span class="t">輪空</span>' : '<span class="t">待填</span>';
+          const resultTxt = r === "W" ? '<span class="w">贏</span>' : r === "L" ? '<span class="l">輸</span>' : r === "BYE" ? '<span class="t">輪空</span>' : r === "N/A" ? '<span class="t">未打</span>' : '<span class="t">待填</span>';
           const parts = [
             OWNER_LABEL[m.owner || "me"],
             m.round,

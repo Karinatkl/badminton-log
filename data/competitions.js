@@ -34,13 +34,13 @@ window.BADMINTON_LOG = {
       links: [],
       note: "11/25–11/30 飛泰國，比賽日只有 11/27–11/28 兩日。女單組別只得三個人報名，其中一個 walkover。",
       schedule: [
-        { date: "2026-11-27", time: "待補", no: "#1280", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "TBD", score: "", note: "晉級先有下一場" },
+        { date: "2026-11-27", time: "待補", no: "#1280", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "L", score: "", note: "首場落敗，首輪出局" },
         { date: "2026-11-27", time: "待補", no: "#1488", event: "混雙", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "待補", opponent: "待補", result: "TBD", score: "", note: "隊友 Li Yiu Fai" },
         { date: "2026-11-27", time: "待補", no: "#1589", event: "男單", round: "淘汰賽", court: "待補", owner: "pofai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "隊友 Hung Po Fai" },
-        { date: "2026-11-27", time: "待補", no: "#1855", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "TBD", score: "", note: "贏 #1280 先出賽" },
+        { date: "2026-11-27", time: "待補", no: "#1855", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "N/A", score: "", note: "未打（首場已落敗）" },
         { date: "2026-11-27", time: "待補", no: "#1920", event: "男單", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "隊友 Li Yiu Fai" },
         { date: "2026-11-28", time: "待補", no: "#2006", event: "男單", round: "淘汰賽", court: "待補", owner: "pofai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "晉級先打" },
-        { date: "2026-11-28", time: "待補", no: "#2268", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "TBD", score: "", note: "贏前兩場先出賽" },
+        { date: "2026-11-28", time: "待補", no: "#2268", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "N/A", score: "", note: "未打（首場已落敗）" },
         { date: "2026-11-28", time: "待補", no: "#2317", event: "男單", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "R1 輪空" },
         { date: "2026-11-28", time: "待補", no: "#2370", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xi Li", result: "W", score: "", note: "組別只得三人，其中一人 walkover" },
         { date: "2026-11-28", time: "待補", no: "#2633", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xin Yi Brown", result: "TBD", score: "", note: "女單兩場都必打" }

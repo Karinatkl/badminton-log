@@ -32,7 +32,7 @@
     ms.forEach((m) => {
       if (m.result === "W") w++;
       else if (m.result === "L") l++;
-      else if (m.result === "BYE") { /* 輪空唔計 */ }
+      else if (m.result === "BYE" || m.result === "N/A") { /* 輪空／未打唔計 */ }
       else tbd++;
     });
     return { w, l, tbd, n: ms.length };

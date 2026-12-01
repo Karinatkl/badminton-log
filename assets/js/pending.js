@@ -6,6 +6,7 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const me = (c) => (c.schedule || []).filter((m) => (m.owner || "me") === "me");
   const isOpen = (m) => !m.result || m.result === "TBD";
+  const notPlayed = (m) => m.result === "N/A" || m.result === "BYE";
 
   const openMatches = [];
   const noSchedule = [];
@@ -14,7 +15,7 @@
   comps.forEach((c) => {
     const ms = me(c);
     if (!ms.length) noSchedule.push(c);
-    ms.forEach((m) => { if (isOpen(m)) openMatches.push({ c, m }); });
+    ms.forEach((m) => { if (isOpen(m) && !notPlayed(m)) openMatches.push({ c, m }); });
     const ev = c.evaluation || {};
     const filled = (ev.good && ev.good.length) || (ev.improve && ev.improve.length) || (ev.next && ev.next.length);
     if (!filled) noEval.push(c);
