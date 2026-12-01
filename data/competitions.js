@@ -36,7 +36,7 @@ window.BADMINTON_LOG = {
       schedule: [
         { date: "2026-11-27", time: "待補", no: "#1280", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "WARIN WANPARE ＋ CHATCHAYA HIRUNPUNNADA（XCITE BADMINTON／SEASCAPE）", result: "L", score: "13:31", note: "首場落敗，首輪出局" },
         { date: "2026-11-28", time: "待補", no: "#2370", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xi Li", result: "W", score: "31:15", note: "組別只得三人，其中一人 walkover" },
-        { date: "2026-11-28", time: "待補", no: "#2633", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xin Yi Brown", result: "W", score: "w/o", note: "女單兩場都必打" }
+        { date: "2026-11-28", time: "待補", no: "#2633", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xin Yi Brown", result: "W", score: "31:0", note: "對手 walkover" }
       ],
       evaluation: {
         scores: { footwork: null, technique: null, tactics: null, fitness: null, mental: null },
