@@ -34,16 +34,14 @@ window.BADMINTON_LOG = {
       links: [],
       note: "11/25–11/30 飛泰國，比賽日只有 11/27–11/28 兩日。女單組別只得三個人報名，其中一個 walkover。",
       schedule: [
-        { date: "2026-11-27", time: "待補", no: "#1280", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "L", score: "", note: "首場落敗，首輪出局" },
+        { date: "2026-11-27", time: "待補", no: "#1280", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "WARIN WANPARE ＋ CHATCHAYA HIRUNPUNNADA（XCITE BADMINTON／SEASCAPE）", result: "L", score: "31:13", note: "首場落敗，首輪出局" },
         { date: "2026-11-27", time: "待補", no: "#1488", event: "混雙", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "待補", opponent: "待補", result: "TBD", score: "", note: "隊友 Li Yiu Fai" },
         { date: "2026-11-27", time: "待補", no: "#1589", event: "男單", round: "淘汰賽", court: "待補", owner: "pofai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "隊友 Hung Po Fai" },
-        { date: "2026-11-27", time: "待補", no: "#1855", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "N/A", score: "", note: "未打（首場已落敗）" },
         { date: "2026-11-27", time: "待補", no: "#1920", event: "男單", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "隊友 Li Yiu Fai" },
         { date: "2026-11-28", time: "待補", no: "#2006", event: "男單", round: "淘汰賽", court: "待補", owner: "pofai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "晉級先打" },
-        { date: "2026-11-28", time: "待補", no: "#2268", event: "混雙", round: "淘汰賽", court: "待補", owner: "me", partner: "Hung Po Fai", opponent: "待補", result: "N/A", score: "", note: "未打（首場已落敗）" },
         { date: "2026-11-28", time: "待補", no: "#2317", event: "男單", round: "淘汰賽", court: "待補", owner: "yiufai", partner: "—", opponent: "待補", result: "TBD", score: "", note: "R1 輪空" },
-        { date: "2026-11-28", time: "待補", no: "#2370", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xi Li", result: "W", score: "", note: "組別只得三人，其中一人 walkover" },
-        { date: "2026-11-28", time: "待補", no: "#2633", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xin Yi Brown", result: "TBD", score: "", note: "女單兩場都必打" }
+        { date: "2026-11-28", time: "待補", no: "#2370", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xi Li", result: "W", score: "15:31", note: "組別只得三人，其中一人 walkover" },
+        { date: "2026-11-28", time: "待補", no: "#2633", event: "女單", round: "循環賽", court: "待補", owner: "me", partner: "—", opponent: "Xin Yi Brown", result: "TBD", score: "w/o", note: "女單兩場都必打" }
       ],
       evaluation: {
         scores: { footwork: null, technique: null, tactics: null, fitness: null, mental: null },
@@ -54,7 +52,7 @@ window.BADMINTON_LOG = {
           "比賽心態穩，冇因為組別細、對面 walkover 而鬆懈。"
         ],
         improve: [
-          "啟動時間太慢，要更早 catch 到對手出手，唔好等到球過網先起動。",
+          "啟動時間太慢，要找對節奏。",
           "身體同動作太僵硬：手腳未放鬆，發力唔順，影響連續性同還原。",
           "自評分數未填。"
         ],
@@ -67,8 +65,8 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-10-25-sea-team",
-      short: "SEA",
-      title: "2026.1025 東南亞團體賽",
+      short: "Smash 10",
+      title: "2026.1025 Smash Tournament",
       title_en: "South East Asia Team Event 2026",
       start: "2026-10-25",
       end: "2026-10-25",
@@ -90,8 +88,8 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-11-20-smash",
-      short: "Smash",
-      title: "2026.1120 「6-11 Smash」女雙",
+      short: "Smash 11",
+      title: "2026.1120 Smash 女雙 Tournament",
       title_en: "6-11 Smash · Women's Doubles",
       start: "2026-11-20",
       end: "2026-11-20",
@@ -160,7 +158,7 @@ window.BADMINTON_LOG = {
     {
       id: "2026-09-korea-anyang",
       short: "安養",
-      title: "2026.0903-0908 韓國（首爾／安養）",
+      title: "2026.0903-0908 韓國高養盃（安養）",
       title_en: "Korea Anyang Open 2026",
       start: "2026-09-05",
       end: "2026-09-06",
@@ -189,8 +187,8 @@ window.BADMINTON_LOG = {
     },
     {
       id: "2026-04-taiwan-ymq",
-      short: "台灣",
-      title: "2026.0408-0415 台灣（YMQ・台北）",
+      short: "清晨",
+      title: "2026.0408-0415 台北清晨盃（YMQ）",
       title_en: "Taiwan YMQ 2026 · Taipei",
       start: "2026-04-08",
       end: "2026-04-15",
