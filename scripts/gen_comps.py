@@ -101,8 +101,11 @@ def video_block(c):
         return '<p>影片連結 <span class="tbd">待補</span></p>'
     if "youtu" in url:
         embed = url.replace("watch?v=", "embed/").replace("youtu.be/", "youtube.com/embed/")
+        label = esc(c.get("video_label") or "")
+        cap = (f'<p class="video-cap"><span class="vlabel">{label}</span> '
+               if label else '<p class="video-cap">')
         return (f'<div class="video"><iframe src="{esc(embed)}" loading="lazy" '
-                f'allowfullscreen></iframe><p class="video-cap">'
+                f'allowfullscreen></iframe>' + cap +
                 f'<a href="{esc(url)}" rel="noopener">{esc(url)}</a></p></div>')
     return f'<p><a href="{esc(url)}" rel="noopener">{esc(url)}</a></p>'
 
