@@ -13,7 +13,7 @@ window.BADMINTON_LOG = {
   competitions: [
     {
       id: "2026-11-28-thailand-sawasdee",
-      short: "SWS",
+      short: "Sawad",
       title: "2026.1125-1130 泰國芭堤雅 Sawasdee Cup",
       title_en: "Sawasdee Cup 2026 · Pattaya",
       start: "2026-11-27",
