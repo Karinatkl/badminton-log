@@ -220,7 +220,7 @@ window.BADMINTON_LOG = {
       type: "individual",
       type_note: "個人名義報名・兼團體",
       events: ["女單", "女雙", "團體"],
-      partner: "待補",
+      partner: "Jimmy / Ernest / Wazai（團體）",
       status: "NEXT",
       fee: "待補",
       video: "",
@@ -230,7 +230,7 @@ window.BADMINTON_LOG = {
         { label: "台北市教育局公告", url: "https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=8D62C97038A13FD8" },
         { label: "全國運動賽事資訊網", url: "https://isports.sa.gov.tw/apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=1&PKNO=44183&ACT_SOURCE_TP_CD=03" }
       ],
-      note: "2027/2/20（六）–2/21（日）高雄燕巢滾水羽球館。已報名女單、女雙、團體三項。報名費、搭檔、賽程待補。",
+      note: "2027/2/20（六）–2/21（日）高雄燕巢滾水羽球館。已報名女單、女雙、團體三項。團體隊友 Jimmy、Ernest、Wazai（隊名待確認）。報名費、女雙搭檔、賽程待補。",
       schedule: [],
       evaluation: { scores: { footwork: null, technique: null, tactics: null, fitness: null, mental: null }, context: "", good: [], improve: [], next: [] }
     }
