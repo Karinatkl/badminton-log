@@ -95,6 +95,7 @@ code {
 .hero .lead { margin: 0 0 22px; font-size: 15px; color: rgba(255,255,255,.82); max-width: 520px; }
 .hero-stats { display: flex; gap: 26px; flex-wrap: wrap; }
 .hero-stats div { min-width: 78px; }
+.hero-stats b small { font-size: 15px; font-weight: 500; color: rgba(255,255,255,.6); }
 .hero-stats b { display: block; font-size: 26px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; }
 .hero-stats span { font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.6); }
 

@@ -38,8 +38,10 @@
     }, { total: 0, w: 0, l: 0, pending: 0 });
     const played = all.w + all.l;
     const rate = played ? Math.round((all.w / played) * 100) + "%" : "—";
+    const done = comps.filter((c) => c.status === "COMPLETED").length;
+    const upcoming = comps.length - done;
     el.innerHTML = [
-      ["賽事", comps.length],
+      ["賽事", upcoming ? `${done}<small> + ${upcoming}</small>` : done],
       ["出賽場次", all.total || "—"],
       ["勝 / 負", played ? `${all.w} / ${all.l}` : "待填"],
       ["勝率", rate]
