@@ -20,7 +20,10 @@ AXES = [
 ]
 TYPE_LABEL = {"individual": "個人", "team": "團體"}
 EVENT_CLASS = {"混雙": "ev-mix", "女雙": "ev-double", "男雙": "ev-double",
-               "單打": "ev-single", "女單": "ev-single", "男單": "ev-single"}
+               "單打": "ev-single", "女單": "ev-single", "男單": "ev-single",
+               "團體": "ev-team"}
+STATUS_LABEL = {"COMPLETED": "已完賽", "NEXT": "已報名・未打", "ONGOING": "進行中",
+                "PLANNING": "計劃中", "WATCH": "關注中", "CANCELLED": "已取消"}
 TBD = {"", "待補", "待確認", "待定", "TBD"}
 
 
@@ -161,7 +164,7 @@ def page(c):
     <header class="comp-head">
       <h1>{esc(c.get('title'))}</h1>
       <p class="comp-meta">
-        <span class="pill" data-status="{esc(c.get('status'))}">{esc(c.get('status'))}</span>
+        <span class="pill" data-status="{esc(c.get('status'))}">{esc(STATUS_LABEL.get(c.get('status'), c.get('status')))}</span>
         <span>{esc(c.get('start'))} – {esc(c.get('end'))}</span>
         <span class="sep">·</span>
         <span>{val(c.get('city'))}, {val(c.get('country'))}</span>

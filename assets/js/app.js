@@ -4,8 +4,9 @@
   if (!DATA) return;
   const comps = DATA.competitions || [];
 
-  const EVENT_CLASS = { "混雙": "ev-mix", "女雙": "ev-double", "男雙": "ev-double", "單打": "ev-single", "女單": "ev-single", "男單": "ev-single" };
+  const EVENT_CLASS = { "混雙": "ev-mix", "女雙": "ev-double", "男雙": "ev-double", "單打": "ev-single", "女單": "ev-single", "男單": "ev-single", "團體": "ev-team" };
   const TYPE_LABEL = { individual: "個人", team: "團體" };
+  const STATUS_LABEL = { COMPLETED: "已完賽", NEXT: "已報名・未打", ONGOING: "進行中", PLANNING: "計劃中", WATCH: "關注中", CANCELLED: "已取消" };
   const OWNER_LABEL = { me: "我", pofai: "Hung Po Fai", yiufai: "Li Yiu Fai" };
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -164,7 +165,7 @@
       vals.forEach((v) => {
         const o = document.createElement("option");
         o.value = v;
-        o.textContent = id === "f-type" ? TYPE_LABEL[v] || v : v;
+        o.textContent = id === "f-type" ? (TYPE_LABEL[v] || v) : id === "f-status" ? (STATUS_LABEL[v] || v) : v;
         sel.appendChild(o);
       });
       if (vals.length <= 1) sel.style.display = "none";

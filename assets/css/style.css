@@ -171,6 +171,7 @@ code {
 .tag.ev-mix   { background: #e7eefb; color: #274f83; }
 .tag.ev-single{ background: #eef0e9; color: #47513f; }
 .tag.ev-double{ background: #f3eaf7; color: #6b3e7d; }
+.tag.ev-team  { background: #e3f1ee; color: #1d6b4f; }
 
 /* 勝負 */
 .wl { font-variant-numeric: tabular-nums; white-space: nowrap; }

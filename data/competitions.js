@@ -8,7 +8,7 @@
 // evaluation.scores: 1–5 自評，null = 未評
 
 window.BADMINTON_LOG = {
-  updated: "2026-12-01",
+  updated: "2026-12-03",
   player: "Karina To",
   competitions: [
     {
@@ -202,6 +202,35 @@ window.BADMINTON_LOG = {
       detail: "comps/2026-04-taiwan-ymq.html",
       links: [{ label: "旅行日誌：台灣行程", url: "https://karinatkl.github.io/travel-log/trips/2026-04-taiwan-ymq/" }],
       note: "七日行程。賽事全名、項目、賽果同檢討都未記錄。",
+      schedule: [],
+      evaluation: { scores: { footwork: null, technique: null, tactics: null, fitness: null, mental: null }, context: "", good: [], improve: [], next: [] }
+    }    ,
+    {
+      id: "2027-02-20-kaohsiung-guenshuei",
+      short: "滾水",
+      title: "高雄滾水聯盟盃全國羽球公開賽",
+      title_en: "Guenshuei League Cup 2027 · Kaohsiung",
+      start: "2027-02-20",
+      end: "2027-02-21",
+      travel_start: "2027-02-19",
+      travel_end: "2027-02-22",
+      country: "Taiwan",
+      city: "高雄",
+      venue: "滾水羽球館（燕巢區滾水路100號）",
+      type: "individual",
+      type_note: "個人名義報名・兼團體",
+      events: ["女單", "女雙", "團體"],
+      partner: "待補",
+      status: "NEXT",
+      fee: "待補",
+      video: "",
+      detail: "comps/2027-02-20-kaohsiung-guenshuei.html",
+      links: [
+        { label: "滾水羽球推廣協會（Facebook）", url: "https://www.facebook.com/guenshuei.A/" },
+        { label: "台北市教育局公告", url: "https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=8D62C97038A13FD8" },
+        { label: "全國運動賽事資訊網", url: "https://isports.sa.gov.tw/apps/TIS/TIS02/TIS0201M_02V1.aspx?SYS=TIS&MENU_PRG_CD=1&ITEM_PRG_CD=1&PKNO=44183&ACT_SOURCE_TP_CD=03" }
+      ],
+      note: "2027/2/20（六）–2/21（日）高雄燕巢滾水羽球館。已報名女單、女雙、團體三項。報名費、搭檔、賽程待補。",
       schedule: [],
       evaluation: { scores: { footwork: null, technique: null, tactics: null, fitness: null, mental: null }, context: "", good: [], improve: [], next: [] }
     }
